@@ -3,7 +3,7 @@
 Este repositório organiza meu plano de estudo em JavaScript, dividido por semanas.  
 
 ## 📌 Resumos e Primeiros Passos
-- [Resumo Geral](docs/estudo-javascript.md)
+- [Resumo Geral](https://github.com/GeovanyEli/Estudo-JavaScript.wiki.git)
 - [Semana 1-2: Conceitos Básicos](docs/estudo-javascript-semana1-2.md)
 - [Semana 3-4: Variáveis e Controle de Fluxo](docs/estudo-javascript-semana3-4.md)
 - [Semana 5-6: Manipulação de Arrays](docs/estudo-javascript-semana5-6.md)
