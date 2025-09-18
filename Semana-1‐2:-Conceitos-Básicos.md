@@ -1,3 +1,19 @@
+## Semana 1-2: Conceitos Básicos
+
+**Metas:**
+- Entender o que é JavaScript e como ele se relaciona com o HTML e o CSS.
+- Aprender sobre variáveis e tipos de dados.
+
+**Conteúdo:**
+- O que é JavaScript e para que serve.
+- Tipos de dados: string, number, boolean, null, undefined, object, array.
+- Declaração de variáveis: let, const, var.
+
+**Atividades práticas:**
+- Crie uma página simples com HTML e inclua um script para exibir mensagens no console.
+- Teste variáveis no console do navegador (ex.: criar uma variável e atribuir valores diferentes).
+
+
 ---
 
 ## Semana 1-2: Conceitos Básicos
